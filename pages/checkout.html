@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - FitZone</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/checkout.css">
+    <!-- Wompi Widget (sandbox) -->
+    <script type="text/javascript" src="https://checkout.wompi.co/widget.js"></script>
+</head>
+<body>
+
+    <!-- Header mínimo -->
+    <header class="checkout-topbar">
+        <a href="../index.html" class="checkout-topbar__brand">FitZone</a>
+        <div class="checkout-topbar__steps">
+            <span class="step step--done">Carrito</span>
+            <span class="step-sep"></span>
+            <span class="step step--active">Resumen</span>
+            <span class="step-sep"></span>
+            <span class="step">Pago</span>
+        </div>
+        <a href="../index.html" class="checkout-topbar__back">Volver a la tienda</a>
+    </header>
+
+    <main class="checkout-layout">
+
+        <!-- Columna izquierda: formulario del comprador -->
+        <section class="checkout-form-col">
+
+            <!-- Datos del comprador -->
+            <div class="checkout-card">
+                <h2 class="checkout-card__title">Datos del comprador</h2>
+                <form id="buyerForm" novalidate>
+                    <div class="field-row">
+                        <div class="field-group">
+                            <label for="buyerName">Nombre completo</label>
+                            <input type="text" id="buyerName" placeholder="Juan Pérez" required>
+                            <span class="field-error" id="errName"></span>
+                        </div>
+                        <div class="field-group">
+                            <label for="buyerEmail">Correo electrónico</label>
+                            <input type="email" id="buyerEmail" placeholder="correo@ejemplo.com" required>
+                            <span class="field-error" id="errEmail"></span>
+                        </div>
+                    </div>
+                    <div class="field-row">
+                        <div class="field-group">
+                            <label for="buyerPhone">Teléfono</label>
+                            <input type="tel" id="buyerPhone" placeholder="3001234567" required>
+                            <span class="field-error" id="errPhone"></span>
+                        </div>
+                        <div class="field-group">
+                            <label for="buyerDoc">Número de documento</label>
+                            <input type="text" id="buyerDoc" placeholder="1234567890" required>
+                            <span class="field-error" id="errDoc"></span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Aviso modo pruebas -->
+            <div class="sandbox-notice">
+                <div class="sandbox-notice__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                </div>
+                <div>
+                    <strong>Modo de pruebas activo</strong>
+                    <p>Esta integración usa las llaves sandbox de Wompi. No se realizarán cobros reales.</p>
+                    <p>Tarjeta de prueba: <code>4242 4242 4242 4242</code> — CVV: <code>123</code> — Venc: cualquier fecha futura.</p>
+                </div>
+            </div>
+
+            <!-- Botón de pago -->
+            <div id="wompiButtonContainer"></div>
+
+        </section>
+
+        <!-- Columna derecha: resumen del pedido -->
+        <aside class="checkout-summary-col">
+            <div class="checkout-card">
+                <h2 class="checkout-card__title">Resumen del pedido</h2>
+                <div id="summaryItems" class="summary-items"></div>
+                <div class="summary-divider"></div>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="summarySubtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>IVA (0%)</span>
+                    <span>$0.00</span>
+                </div>
+                <div class="summary-row summary-row--total">
+                    <span>Total</span>
+                    <span id="summaryTotal">$0.00</span>
+                </div>
+            </div>
+
+            <div class="checkout-card checkout-card--security">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <p>Pago seguro procesado por <strong>Wompi</strong>. Tu información está protegida con cifrado SSL.</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- Pantalla de resultado -->
+    <div id="resultScreen" class="result-screen" style="display:none;">
+        <div class="result-card" id="resultCard">
+            <div class="result-icon" id="resultIcon"></div>
+            <h2 id="resultTitle"></h2>
+            <p id="resultMessage"></p>
+            <p class="result-ref">Referencia: <strong id="resultRef"></strong></p>
+            <div class="result-actions">
+                <a href="../index.html" class="btn-result-primary">Volver al inicio</a>
+                <a href="#" id="resultRetry" class="btn-result-secondary" style="display:none;">Intentar de nuevo</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/js/cart.js"></script>
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/checkout.js"></script>
+</body>
+</html>

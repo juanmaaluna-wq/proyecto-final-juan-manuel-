@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone - Tu Gimnasio de Confianza</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>FitZone</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="pages/planes.html">Planes</a></li>
+                    <li><a href="pages/ejercicios.html">Ejercicios</a></li>
+                    <li><a href="pages/tienda.html">Tienda</a></li>
+                    <li><a href="pages/galeria.html">Galería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <div class="cart-container">
+                    <button id="cartBtn" class="cart-btn">
+                        🛒 <span id="cartCount">0</span>
+                    </button>
+                </div>
+                <a href="pages/login.html" class="btn-secondary">Iniciar Sesión</a>
+                <a href="pages/register.html" class="btn-primary">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Principal -->
+    <section id="inicio" class="hero">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200" alt="Gimnasio moderno FitZone">
+        </div>
+        <div class="hero-content">
+            <h2>Transforma Tu Cuerpo, Transforma Tu Vida</h2>
+            <p>Únete a la comunidad fitness más motivadora de la ciudad. Equipos de última generación, entrenadores certificados y un ambiente que te inspirará a alcanzar tus metas.</p>
+            <a href="pages/register.html" class="btn-cta">Comienza Hoy</a>
+        </div>
+    </section>
+
+    <!-- Planes Destacados -->
+    <section id="planes-destacados" class="featured-plans">
+        <div class="container">
+            <h2>Planes Destacados</h2>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" alt="Plan Básico">
+                    </div>
+                    <h3>Plan Básico</h3>
+                    <div class="price">$29/mes</div>
+                    <ul>
+                        <li>Acceso al gimnasio</li>
+                        <li>Área de cardio</li>
+                        <li>Vestuarios</li>
+                    </ul>
+                    <button class="btn-cart" data-plan="basico" data-price="29" data-name="Plan Básico">Agregar al Carrito</button>
+                </div>
+                <div class="plan-card featured">
+                    <div class="plan-image">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800" alt="Plan Premium">
+                    </div>
+                    <h3>Plan Premium</h3>
+                    <div class="price">$49/mes</div>
+                    <ul>
+                        <li>Todo del Plan Básico</li>
+                        <li>Clases grupales</li>
+                        <li>Entrenador personal (2 sesiones)</li>
+                        <li>Área de pesas</li>
+                    </ul>
+                    <button class="btn-cart" data-plan="premium" data-price="49" data-name="Plan Premium">Agregar al Carrito</button>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-image">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800" alt="Plan Elite">
+                    </div>
+                    <h3>Plan Elite</h3>
+                    <div class="price">$79/mes</div>
+                    <ul>
+                        <li>Todo del Plan Premium</li>
+                        <li>Entrenador personal ilimitado</li>
+                        <li>Nutricionista</li>
+                        <li>Acceso 24/7</li>
+                    </ul>
+                    <button class="btn-cart" data-plan="elite" data-price="79" data-name="Plan Elite">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Lo Que Dicen Nuestros Miembros</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400" alt="María González">
+                    </div>
+                    <p>"FitZone cambió mi vida completamente. Los entrenadores son increíbles y el ambiente es muy motivador."</p>
+                    <cite>- María González</cite>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="Carlos Rodríguez">
+                    </div>
+                    <p>"Las instalaciones son de primera calidad y siempre están limpias. ¡Recomiendo FitZone al 100%!"</p>
+                    <cite>- Carlos Rodríguez</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contact-section">
+        <div class="contact-bg">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200" alt="Contacto FitZone">
+        </div>
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Calle Principal 123<br>Ciudad, Estado 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@fitzone.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Lun - Vie: 6:00 AM - 10:00 PM<br>Sáb - Dom: 8:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envíanos un Mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <input type="text" placeholder="Nombre" required>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <input type="text" placeholder="Asunto" required>
+                        <textarea placeholder="Mensaje" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FitZone</h3>
+                    <p>Tu gimnasio de confianza desde 2020</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📍 Calle Principal 123</p>
+                    <p>📞 (555) 123-4567</p>
+                    <p>✉️ info@fitzone.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FitZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Modal del Carrito -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Carrito de Compras</h3>
+                <span class="cart-close">&times;</span>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Los items se agregan dinámicamente -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total: $<span id="cartTotal">0</span></strong>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn-secondary" id="clearCart">Limpiar Carrito</button>
+                    <button class="btn-primary" id="checkout">Proceder al Pago</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/mobile-menu.js"></script>
+    <script src="assets/js/interactive.js"></script>
+</body>
+</html>
